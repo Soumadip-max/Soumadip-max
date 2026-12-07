@@ -1,5 +1,13 @@
+<!-- Blank Moving Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:881337,100:e11d48&height=170&section=header&text=SOUMADIP%20KAR&fontSize=38&fontColor=38bdf8&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20AI%20%26%20Systems%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=140&section=header" width="100%" />
+</div>
+
+<!-- Custom Font Typing Header -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=HI%2C+I'M+SOUMADIP+KAR;FULL-STACK+%26+AI+BUILDER;SYSTEMS+%26+BACKEND+DEV" alt="Typing SVG" />
+  </a>
 </div>
 
  # 💫 About Me:
