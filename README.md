@@ -1,6 +1,6 @@
-<!-- Top Gradient Banner -->
+<!-- Top Animated Moving Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0d9488,100:10b981&height=120&section=header&text=SOUMADIP%20KAR&fontSize=36&fontColor=ffffff&fontAlignY=52&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0d9488,100:10b981&height=150&section=header&text=SOUMADIP%20KAR&fontSize=36&fontColor=ffffff&fontAlignY=38" width="100%" />
 </div>
 
 <!-- Animated Typing Tagline -->
