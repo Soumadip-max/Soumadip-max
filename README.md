@@ -1,6 +1,5 @@
-<!-- Top Animated Moving Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0d9488,100:10b981&height=150&section=header&text=SOUMADIP%20KAR&fontSize=36&fontColor=ffffff&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:881337,100:e11d48&height=170&section=header&text=SOUMADIP%20KAR&fontSize=38&fontColor=38bdf8&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20AI%20%26%20Systems%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 </div>
 
  # 💫 About Me:
